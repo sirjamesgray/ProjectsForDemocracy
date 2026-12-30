@@ -24,6 +24,8 @@ The list began on December 29, 2017. Each project now has its own folder with th
 
 Effort and impact are first guesses from December 2026, meant to start the discussion about what to build first.
 
+**New:** each project now has ideas for who to start with, how it could spread and how it could pay for itself. The shared rules, real examples and a suggested order are in [How these projects could spread and pay for themselves](FUNDING.md).
+
 ## How they fit together
 
 ```mermaid
@@ -46,6 +48,7 @@ flowchart LR
 2. Estimate the effort for the smallest useful version.
 3. Weigh how achievable it is against how much it would change.
 4. Find one person or group who would use it now.
+5. Name who could pay for part of it without changing what it says.
 
 ## Contributing
 

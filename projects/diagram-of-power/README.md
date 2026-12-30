@@ -33,6 +33,15 @@ A collaborative diagram to identify power structures. An investigative journalis
 - [Open source investigations](https://www.getwewrite.app/rfIqUcXzrqaTBvzqCggX)
 - [Citizen journalism](https://www.getwewrite.app/HBpLnX7bbzRq6CdX06Oj)
 - [Graph view](https://www.getwewrite.app/0DO8ljYSnIG8viIgXHNo)
+- [Bounty Hunter Journalism](https://www.getwewrite.app/zLyJmpGC49rWxuMUwL6U): readers fund the person who digs up the answer
+- [Investigative journalism](https://www.getwewrite.app/ukEjxWfuTO7ohGomrlWL): names forensic accounting, and the need for libel advice
+- [WeWrite for Investigative Writers](https://www.getwewrite.app/eaPkTHQKDV58tKgFblsu): timelines, source logs and written breakdowns others can check
+- [Connect all observations](https://www.getwewrite.app/9yDmcdJSNQwidjGiGltC)
+- [Information asymmetry](https://www.getwewrite.app/z5EujkeylOSUY58scSR1): one side of a deal knows more than the other
+- [Org chart](https://www.getwewrite.app/wuGohvY5SDFr1jydRnz6): makes the chain of command clear
+- [Degrees of separation](https://www.getwewrite.app/olaCJOdYXEtvKr6I2Ejw)
+- [Seek primary sources](https://www.getwewrite.app/OFPTytiLzjwiUXywPM3I)
+- [Back up your claims](https://www.getwewrite.app/vC8fkV6hWXUVUpXoQyEn)
 
 > Everything from here down is a first draft added in December 2026, to be corrected and argued with.
 
@@ -61,6 +70,46 @@ One city council. Show each member, their recent votes, their top donors and the
 - Getting a claim about a real person wrong can hurt them and is a legal risk. It needs sourcing rules, corrections and a right of reply.
 - Private people should stay out. Where is the line between a powerful person and a private one?
 - Should this be its own app, or a structured layer on top of WeWrite pages?
+
+## New ideas
+
+- **Start from a decision.** "Who can say yes to this?" is more useful than a web of every connection. Draw the chain for one real decision, such as a contract or a zoning change.
+- **Show the shortest path.** Pick any two names and see the shortest chain of sourced links between them. This turns a tangled graph into one sentence.
+- **Level the field.** People who lobby for a living already keep maps like this. The point is to give everyone else the same view.
+- **Show what is missing.** A gap marked "nobody has found this yet" invites help. Hiding gaps makes the map look finished when it isn't.
+
+## Who to start with
+
+A local reporter or a tenant group preparing for one council vote.
+
+## How it could spread
+
+- **The thing people share:** a path card. Two names, the links between them, a source under each link.
+- **The moment:** publish "Who decides?" a week before a contested vote, while people are already looking.
+- **Built-in reach:** newsrooms can embed a live chart in a story, and every embed links back.
+- **A launch stunt:** print the chart for one vote as a poster with a QR code, and hand it out at the meeting.
+- **A reason to help:** small bounties for missing links, paid only when the source checks out.
+
+## How it could pay for itself
+
+- **Free forever:** every public map, source and export.
+- **Paid:** private workspaces for newsrooms and watchdog groups before they publish, training, and commissioned maps whose findings are published in full.
+- **Who has done something close:** [MuckRock](https://www.muckrock.com/financial/) says its running costs are mainly paid by user payments and subscriptions, with grants on top.
+- **First test:** ask three local newsrooms whether they would pay for one private investigation workspace.
+
+## Lines it should not cross
+
+- Nobody can pay to be added, removed or softened. Corrections are always free.
+- No money from anyone on the map, including parties and candidates.
+- No home addresses, families or private people.
+
+## Next three steps
+
+1. Pick one upcoming decision in one city.
+2. Draw its chain by hand, with a source on every link.
+3. Show it to one reporter and one organizer before building any software.
+
+Shared rules and examples for all projects: [How these projects could pay for themselves](../../FUNDING.md)
 
 ## Draft viability
 

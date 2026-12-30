@@ -49,6 +49,18 @@ flowchart TD
 - [Automation](https://www.getwewrite.app/kOvD5MpVcVaMTF1nbWun)
 - [Annotated time-lapse video of work](https://www.getwewrite.app/uBVWrAIZAM5Hl6gbJHi0): one way to capture how a task is really done
 - [Diagram of the whole economy](https://www.getwewrite.app/OLGCezJXhm7X1dnMMJ6z)
+- [Write about your job to automate it](https://www.getwewrite.app/XdIT7nDdYgwiSbgJOvYy)
+- [Describe every job with words](https://www.getwewrite.app/q6YFBSqDBinL1qVXpTyQ): textbooks and task databases already describe many jobs
+- [Time and motion study](https://www.getwewrite.app/lAEgrf9uJZ2E8VsNz6HT): recording work to find the slow parts
+- [Bill of operations](https://www.getwewrite.app/zqhKdNRDUYRgZkHrV6XF): the list and order of tasks needed to build something
+- [Scientific Management](https://www.getwewrite.app/DjVPzK90fcCdTtGrEuuA): also warns that this can become workplace surveillance
+- [Automation Consultant](https://www.getwewrite.app/D5Pto4TaGwiWwc3ikHng): a way to be paid for the work
+- [Automate every company](https://www.getwewrite.app/u2tK4FiAFu725DDfmIwH)
+- [Robot economics](https://www.getwewrite.app/rnbB6mZD5kYfvMKSe2Vy): owning, renting or hiring robots
+- [Technological unemployment](https://www.getwewrite.app/YV6V94PztEAlUNOqH6gu)
+- [Niche destruction](https://www.getwewrite.app/fGCEzEPwOgzXtB24bsMF): why society has to adapt together
+- [Owners and Workers](https://www.getwewrite.app/cwKhZB5LZ4PIcbl4r3Gw)
+- [Align incentives](https://www.getwewrite.app/0LKRgvK2BLyNBUhe7DFt)
 
 > Everything from here down is a first draft added in December 2026, to be corrected and argued with.
 
@@ -73,6 +85,45 @@ One job, mapped by someone who used to do it. Asking people about a *previous* j
 - An employer could use a worker's own diagram to replace them. What does the worker get, and who controls the diagram?
 - Workplace processes may be confidential. Contributors need clear guidance on what not to share.
 - The 2017 text waits for mass unemployment before considering solutions. Is that still right?
+
+## New ideas
+
+- **Ask who gets the hour.** Every automated step must say where the saved time went: shorter days, higher pay, lower prices or profit. That one field keeps the project true to its purpose.
+- **Start with the worst hour of the week.** People will gladly map the task they hate. Asking them to map their whole job feels like a threat.
+- **Let AI draft and workers correct.** Someone describes or records a task, AI turns it into steps, and the worker fixes what it got wrong.
+- **Share the steps.** Many jobs contain the same task, such as entering an invoice. Map it once and link it everywhere.
+
+## Who to start with
+
+People who used to do a job, then a worker co-op, where the people doing the work also decide what happens to the time saved.
+
+## How it could spread
+
+- **The thing people share:** a job card, "62% of my old job is still human" (an invented number), with the steps listed underneath.
+- **Proof of interest:** [Will Robots Take My Job?](https://willrobotstakemyjob.com/) has been giving people a risk score since 2017. This would show the steps behind the answer, and what workers could gain.
+- **Short videos:** a sped-up task with each step labeled as it happens. "I used to do this for a living" is a good opening line.
+- **A launch stunt:** a public vote on the most hated task in one trade, followed by an open attempt to automate it.
+
+## How it could pay for itself
+
+- **Free forever:** public job maps, the method and the file format.
+- **Paid:** mapping and automation work for co-ops and small firms that agree in writing how the gains are shared.
+- **Share the money:** people whose maps are used in paid work get a cut.
+- **First test:** one paid mapping session with one small co-op, for one task.
+
+## Lines it should not cross
+
+- A map is never sold to an employer without the workers who made it agreeing.
+- No secret recording, and no scoring of individual workers.
+- Maps cannot be used to choose who gets fired. Put it in the contract.
+
+## Next three steps
+
+1. Jamie maps one past job, start to finish.
+2. Two other people who did the same job correct it.
+3. Automate its worst step and publish the time saved.
+
+Shared rules and examples for all projects: [How these projects could pay for themselves](../../FUNDING.md)
 
 ## Draft viability
 

@@ -26,6 +26,16 @@ Cost analysis of every consumer product to visualize industrial inefficiencies. 
 - [Better price discovery will collapse capitalism](https://www.getwewrite.app/UIW2WpulsgA3K7xvMhmy)
 - [Price discovery](https://www.getwewrite.app/h6gPpIkWf8Pi2rdlZqqL)
 - [Tendency of the rate of profit to fall](https://www.getwewrite.app/mCyNnpQRiLV8P10thuZQ)
+- [Margins](https://www.getwewrite.app/lm6depve5TvIntF998Ss)
+- [Bill of Materials](https://www.getwewrite.app/hPdunV7oPUSuT1p8WHi4): a parts list plus a list of steps can describe anything you make
+- [Planned obsolescence](https://www.getwewrite.app/4Q8KgUGDUaXpqoWKdFgt): things made to not last
+- [Past transactions cost analysis](https://www.getwewrite.app/jGzOJhZDOcVa1zqrqQcl): what you could have saved on things you already bought
+- [Information symmetry](https://www.getwewrite.app/Uuaqbx3oTHAJ7O87jTLC): when both sides know everything
+- [The Market for Lemons](https://www.getwewrite.app/8wA5qtLyBb3Bf9EfXBdw): what goes wrong when buyers can't tell good from bad
+- [The solution for high prices](https://www.getwewrite.app/weS2o0AesioMNCIDgJUe)
+- [Technological deflation](https://www.getwewrite.app/qfELPVKQNClHhvuxmUq9)
+- [Race to the bottom](https://www.getwewrite.app/6UBZOsbgZUN9aKGj1okJ)
+- [Deflation](https://www.getwewrite.app/LSgFCNDMPg3haXHcGcTt)
 
 > Everything from here down is a first draft added in December 2026, to be corrected and argued with.
 
@@ -51,6 +61,46 @@ Ten everyday products on one page, such as eggs, insulin, a T-shirt and a phone.
 - Companies report margins for the whole business, rarely for one product. Most product numbers will be estimates.
 - Gross margin is not profit. Rent, wages, research and tax come out of it, and mixing them up would sink the project's credibility.
 - Which products would change what people do once they saw the numbers?
+
+## New ideas
+
+- **Start where costs are already public.** [Cost Plus Drugs launched by showing what it pays, plus a 15% markup and a pharmacy fee](https://money.com/mark-cuban-pharmacy-drug-prices-comparison/). Open hardware often publishes its parts list. These give the first bars that are truly "reported".
+- **Show cost per year of use.** Boots at $60 that last one year cost more than boots at $180 that last six, which work out to $30 a year. This brings in planned obsolescence without accusing anyone.
+- **Let people check their own basket.** Total a week of shopping and show the range that went to materials, workers, stores and profit.
+- **Follow the price over time.** If a price rises and its main ingredient gets cheaper, that gap is the story.
+
+## Who to start with
+
+Shoppers comparing two versions of the same everyday thing, and buying clubs that purchase in bulk.
+
+## How it could spread
+
+- **The thing people share:** a store receipt, redrawn so each line shows where the money went.
+- **The game:** guess the cost, then see the answer. One product a day, with a score to share.
+- **The moment:** use it when a price is already in the news, such as eggs or insulin.
+- **The habit:** scan something in the store. [Yuka](https://yuka.io/en/independence) shows people will do this for food and cosmetics.
+
+## How it could pay for itself
+
+- **Free forever:** every product page, source and method.
+- **Paid by shoppers:** a small membership for extras such as saved baskets, price history and offline use.
+- **Paid by groups:** cost benchmarks for co-ops and buying clubs.
+- **Who has done it:** Yuka keeps scanning free, takes nothing from brands, and reports [about $11.9 million from premium memberships in 2025](https://yuka.io/en/independence). It is the closest proof that a shopper's tool can pay its own way.
+- **First test:** a waiting list for the membership on the ten-product page.
+
+## Lines it should not cross
+
+- No money from brands or stores. No ads, affiliate links or sponsored alternatives.
+- An estimate is never shown as a fact. Ranges and sources stay visible in every shared image.
+- Shopping history belongs to the shopper and is never sold.
+
+## Next three steps
+
+1. Pick ten products, at least three with published costs.
+2. Draw one receipt and test whether people understand it in five seconds.
+3. Run the guessing game with a small group, then decide on a scanner.
+
+Shared rules and examples for all projects: [How these projects could pay for themselves](../../FUNDING.md)
 
 ## Draft viability
 
