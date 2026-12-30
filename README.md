@@ -1,75 +1,59 @@
-# ProjectsForDemocracy
+# Projects for Democracy
 
-When it's ready, all of these will be moved over to [WeWrite](https://github.com/WeWriteApp), where each idea can collect recurring donations. 
+Projects for a more democratic society: participatory democracy, full transparency and shared abundance.
 
-These are from Dec 29, 2017: 
+The list began on December 29, 2017. Each project now has its own folder with the original idea, sketches, related writing and a small first version to build.
 
-Projects for a more democratic society, participatory democracy, full transparency, etc.
+**Read and discuss on WeWrite:** [Projects for Democracy](https://www.getwewrite.app/UkplG6JKQfDbVOGqyNOT)
 
-All projects live in [this trello board](https://trello.com/b/2pETMHrd) before they are built on github.
+## Projects
 
-## Diagram of Power
+| Project | What it does | Smallest first version | Effort for that version | Impact if it works |
+|---|---|---|---|---|
+| [Diagram of Power](projects/diagram-of-power/README.md) | Map who holds power and how they connect | One city council | Medium | High |
+| [Demands Progress Tracker](projects/demands-tracker/README.md) | Follow a demand from idea to law | One demand in one city | Small | High |
+| [Automate All Jobs](projects/automate-all-jobs/README.md) | Map every task so machines can take it over | One job, mapped by someone who used to do it | Small | High |
+| [Cost vs. Price Analysis](projects/cost-vs-price/README.md) | Show where the money in a price goes | Ten everyday products | Small | Medium to high |
+| [Democratically Planned Economy](projects/democratically-planned-economy/README.md) | A modern Project Cybersyn | One food co-op or pantry | Medium | Very high |
+| [Map to Replace Landlords](projects/map-to-replace-landlords/README.md) | See what a building costs if tenants run it | A calculator for one building | Small | High |
+| [Source Code Availability Diagram](projects/source-code-availability/README.md) | Map which software is open | A table of 50 apps (may be out of date) | Medium | Low to medium |
+| [UBI Simulator](projects/ubi-simulator/README.md) | Redirect spending and see the income per person | One page with sliders | Small | Medium |
+| [General Purpose Map-Based Wiki](projects/map-based-wiki/README.md) | A map anyone can add knowledge to | One neighborhood, one layer | Medium | Medium to high |
+| [Prison Oversight](projects/prison-oversight/README.md) | Show who runs prisons and who profits | One county jail | Medium | High |
+| [Rebuild from Wireframes](projects/rebuild-from-wireframes/README.md) | Rebuild closed apps in the open | One simple tool | Small | Medium |
 
-A collaborative diagram to identify power structures. An investigative journalism tool.
+Effort and impact are first guesses from December 2026, meant to start the discussion about what to build first.
 
-![](https://raw.githubusercontent.com/sirjamesgray/ProjectsForLiberation/master/images/power.png)
+## How they fit together
 
-## Demands Progress Tracker
+```mermaid
+flowchart LR
+  jobs[Automate All Jobs] --> plan[Democratically Planned Economy]
+  cost[Cost vs. Price] --> plan
+  map[Map-Based Wiki] --> plan
+  cost --> ubi[UBI Simulator]
+  jobs --> ubi
+  power[Diagram of Power] --> demands[Demands Tracker]
+  demands --> plan
+  power --> prison[Prison Oversight]
+  map --> homes[Map to Replace Landlords]
+  source[Source Code Availability] --> rebuild[Rebuild from Wireframes]
+```
 
-To track the progress of popular demands. A pipeline from ideas to legislation. Visualize milestones, obstacles, possible pathways, alternatives, etc.
+## How to choose what to build
 
-Gantt chart interface, horizontal timeline interface with branching and color coding.
+1. List what the project needs.
+2. Estimate the effort for the smallest useful version.
+3. Weigh how achievable it is against how much it would change.
+4. Find one person or group who would use it now.
 
-![](https://raw.githubusercontent.com/sirjamesgray/ProjectsForLiberation/master/images/demands.png)
+## Contributing
 
-## Automate All Jobs
+- Open an issue or a pull request to add ideas, sources or corrections.
+- Take any of these ideas and build your own version. Please link back here so it can be shared.
+- Or write about one on [WeWrite](https://www.getwewrite.app/) and link to its page.
 
-In order to abolish wage slavery and to reach a better stage of human society, we should automate our jobs. This tool will be used to map out all tasks and processes involved with each job, so we can reduce human labor.
+## Related
 
-Solutions to mass unemployment will be be considered only after sufficent unemployment is reached. Proposed soutions include a universal income (UBI) and democratic command of the economy, abolition of profit, and moneyless post-scarcity society.
-
-Solutions can be facilitated with the above "Demands Progress Tracker".
-
-![](https://raw.githubusercontent.com/sirjamesgray/ProjectsForLiberation/master/images/automation.png)
-
-## Cost vs. Price Analysis
-
-Cost analaysis of every consumer product to visualize industrial inefficiencies. We can optimize those inefficencies, reduce waste, and reduce corporate profits. Visualizing profits and inefficiencies will allow us to reduce the cost of consumer products.
-
-![](https://raw.githubusercontent.com/sirjamesgray/ProjectsForLiberation/master/images/profit.png)
-
-## Democratically Planned Economy
-
-A modern reincarnation of Chile's [Project Cybersyn](https://en.wikipedia.org/wiki/Project_Cybersyn) which, ideally, will be led by [we, the people](https://youtu.be/e_bXlEvygHg?t=4m5s). (watch until 4:30: "ah yes, at last, system 5, the people")
-
-[needs image]
-
-## Map to replace landlords
-
-Landlords are a cost inefficency. Profiteering and rent-seeking are not cool. Buildings can be democratically managed by their tenants (to form [Housing Cooperatives](https://en.wikipedia.org/wiki/Housing_cooperative)).
-
-The concept is comprised of the following components
-- a "Zillow" interface to visualize rent prices
-- a [B.I.M.](https://en.wikipedia.org/wiki/Building_information_modeling) simulator to estimate potential savings under a housing cooperative model
-- a "Nextdoor" social media aspect to help tenants organize together and make collective demands
-
-[needs image]
-
-## Source Code Avaialability Diagram
-
-map out all software with wireframes, rebuild all source code by observation (codepen-esque interface to do so), visualize code coverage.
-
-The goal is to get to 100% source code reconstruction - open source by observation.
-
-![](https://raw.githubusercontent.com/sirjamesgray/ProjectsForLiberation/master/images/source%20code.png)
-
-## UBI Simulator
-
-a tool to visualize how we could redistribute current expenditures (military spending, etc.) to provide a universal basic income for all citizens.
-
-data points:
-- (p) number of citizens
-- (c) existing spending ( $ / time unit )
-- % of existing spending (c) to redirect to each citizen (p)
-
-[needs image]
+- [JumpStart HackPack](https://github.com/jcklpe/Jumpstart-HackPack): another person's project to help civic groups get started at hackathons
+- [Open Source Ideas](https://www.getwewrite.app/vGKTd8WVRoG7ajYD5l9B) on WeWrite
